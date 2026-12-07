@@ -4,3 +4,7 @@ data/
 __pycache__/
 *.pyc
 .DS_Store
+*.demo-login.json
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
